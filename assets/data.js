@@ -4,7 +4,7 @@
  */
 window.ACR = {};
 
-ACR.UPDATED = "19. 11. 2026";
+ACR.UPDATED = "26. 11. 2026";
 
 ACR.SOURCES = {
   mo_pocty: ["MO ČR – odpověď na žádost o informace: počty vojáků (11/2025, PDF)", "https://statnisluzba.mo.gov.cz/sites/statnisluzba/files/2025-11/Po%C4%8Dty%20voj%C3%A1k%C5%AF.pdf"],
@@ -87,6 +87,12 @@ ACR.SOURCES = {
   ed_cv90sv: ["Ekonomický deník (18. 11. 2026): zpoždění CV90, Švédové nabízejí technologie a výcvik", "https://ekonomickydenik.cz/zpozdeni-bvp-cv90-technologie-vycvik/"],
   mo_sumava: ["MO ČR (18. 11. 2026): MO splnilo na Šumavě všechny kroky k přípravě sanace", "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/ministerstvo-obrany-splnilo-na-sumave-vsechny-kroky-k-priprave-sanace-266906/"],
   ed_gallant: ["Ekonomický deník (19. 11. 2026): armády V4 zahájily v Polsku cvičení Gallant Cheetah 2026", "https://ekonomickydenik.cz/gallant-cheetah-2026-cviceni-v4/"],
+  mo_caslav26: ["MO ČR (19. 11. 2026): ministr Zůna jednal s obcemi z okolí základny Čáslav, první F-35 nejdříve koncem 2031", "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/ministerstvo-obrany-je-pripraveno-spolupracovat--ujistil-ministr-zuna-zastupce-obci-z-okoli-zakladny-caslav-266914/"],
+  mo_vs26: ["MO ČR (24. 11. 2026): projev ministra obrany na velitelském shromáždění NGŠ AČR", "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/projev-ministra-obrany-na-velitelskem-shromazdeni-ngs-acr-266948/"],
+  ctk_vs26: ["ČTK (24. 11. 2026): armáda bude při rozpočtu 2 % HDP stěží rozvíjet nové projekty, řekl Hlaváč", "https://www.ceskenoviny.cz/zpravy/armada-bude-pri-rozpoctu-2-hdp-stezi-rozvijet-nove-projekty-rekl-hlavac/2905715"],
+  mo_pvo_pr: ["MO ČR (24. 11. 2026): Na pravou míru – protivzdušná obrana není PR akce", "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/na-pravou-miru:-protivzdusna-obrana-neni-pr-akce--ale-plan-rozlozeny-v-case-i-rozpoctu-266952/"],
+  ctk_roboti: ["ČTK (24. 11. 2026): armáda testuje na Přerovsku pozemní roboty", "https://www.ceskenoviny.cz/zpravy/armada-testuje-na-prerovsku-pozemni-roboty-bude-tam-cvicit-operatory/2905945"],
+  ct_safe2: ["ČT24 (25. 11. 2026): vláda schválila zapojení Česka do druhé fáze programu SAFE", "https://ct24.ceskatelevize.cz/clanek/domaci/vlada-schvalila-zapojeni-ceska-do-druhe-faze-programu-safe-oznamil-zuna-379896"],
   wiki: ["Wikipedie: Armáda České republiky", "https://cs.wikipedia.org/wiki/Arm%C3%A1da_%C4%8Cesk%C3%A9_republiky"]
 };
 
@@ -94,10 +100,10 @@ ACR.SOURCES = {
 ACR.KPI = [
   {lbl: "Vojáci z povolání – celý rezort", v: "30 097", d: "včetně Vojenského zpravodajství, Vojenské policie a Hradní stráže (údaj premiéra)", date: "k 1. 8. 2026", src: "ir_nabor26"},
   {lbl: "Vojáci v Armádě ČR", v: "26 407", d: "bez MO, VZ a dalších; v roce 2026 nastoupilo 2 394, odešlo 519, čistě +1 875", date: "k 20. 8. 2026", src: "ir_nabor26"},
-  {lbl: "Cíl KVAČR 2040", v: "až 38 000", d: "vojáků z povolání podle zveřejněné verze koncepce, kterou vláda 2. 11. 2026 schválila se změnou; původní dokument uváděl nejméně 32 000 do roku 2030 a 10 000 v aktivní záloze, tento milník nová verze vypustila. Zůstává nábor nejméně 3 000 vojáků a 1 000 záložníků ročně.", date: "zveřejněno 11. 11. 2026", src: "ctk_kvacr38", bar: [26407, 38000]},
+  {lbl: "Cíl KVAČR 2040", v: "až 38 000", d: "vojáků z povolání podle zveřejněné verze koncepce, kterou vláda 2. 11. 2026 schválila se změnou; původní dokument uváděl nejméně 32 000 do roku 2030 a 10 000 v aktivní záloze, tento milník nová verze vypustila. Zůstává nábor nejméně 3 000 vojáků a 1 000 záložníků ročně. Ministr Zůna 24. 11. 2026 potvrdil ambici 38 000 vojáků v AČR, v celém rezortu ~44 000, a 15 000 v aktivní záloze.", date: "zveřejněno 11. 11. 2026, potvrzeno 24. 11. 2026", src: "mo_vs26", bar: [26407, 38000]},
   {lbl: "Aktivní záloha", v: "4 849", d: "poslední zveřejněný stav; původní cíl 10 000 do roku 2030 (zveřejněná KVAČR 2040 milník 2030 vypustila, ČTK 11. 11. 2026), v roce 2026 cílová naplněnost 75 % u operačních útvarů a 44 % u teritoriálních sil", date: "k 1. 10. 2025", src: "mo_az", bar: [4849, 10000]},
   {lbl: "Nábor 2027 – plán", v: "3 550", d: "nových vojáků z povolání; rozpočet počítá s 33 044 místy vojáků", date: "návrh rozpočtu 2027", src: "ed_rozp27"},
-  {lbl: "Rozpočet MO 2027 – návrh", v: "190,9 mld Kč", d: "o 36,1 mld Kč (23 %) více než 2026; obranné výdaje celkem 2,04 % HDP", date: "návrh 10/2026", src: "ed_rozp27"},
+  {lbl: "Rozpočet MO 2027 – návrh", v: "190,9 mld Kč", d: "o 36,1 mld Kč (23 %) více než 2026; obranné výdaje celkem 2,04 % HDP; ministr 24. 11. 2026: 191 mld Kč, historicky nejvyšší", date: "návrh 10/2026", src: "ed_rozp27"},
   {lbl: "Investice 2027 – návrh", v: "81,8 mld Kč", d: "programové financování, 42,9 % výdajů MO; v roce 2026 56 mld Kč", date: "návrh 10/2026", src: "ed_rozp27"},
   {lbl: "Rozpočet MO 2026", v: "154,8 mld Kč", d: "kapitola MO ≈ 1,73 % HDP; vláda vykazuje 184 mld Kč (2,06 % HDP) včetně jiných resortů", date: "2026", src: "sz_drony"}
 ];
@@ -153,7 +159,7 @@ ACR.TECH = [
   ["2K12 KUB", "Protivzdušná obrana", "4 baterie", "SSSR", "old", "25. plrp Strakonice, nahradí SPYDER.", "e15_vyzbroj", "kub", "kub"],
   ["RBS-70", "Protivzdušná obrana", "32", "Švédsko", "ok", "Přenosné protiletadlové komplety krátkého dosahu.", "e15_vyzbroj", "rbs70", "rbs70"],
   ["JAS-39C/D Gripen", "Letectvo", "14 → 12", "Švédsko", "ok", "Pronájem prodloužen do 2035 (smlouva 1. 9. 2025, 16,7 mld Kč s DPH + ~4 mld modernizace); po roce 2027 12 kusů. Dočasně Pardubice.", "fb_gripen", "gripen", "gripen"],
-  ["F-35A Lightning II", "Letectvo", "24", "USA / Itálie", "ord", "Celkem ~106 mld Kč (letouny, výzbroj, výcvik, podpora) + rekonstrukce Čáslavi. První kusy 2029 (výcvik v USA), v Česku od 2031, všechny do 2035.", "nv_caslav", "f35", "f35"],
+  ["F-35A Lightning II", "Letectvo", "24", "USA / Itálie", "ord", "Celkem ~106 mld Kč (letouny, výzbroj, výcvik, podpora) + rekonstrukce Čáslavi. První kusy 2029 (výcvik v USA), v Česku od 2031 – přílet do Čáslavi podle MO nejdříve koncem roku 2031 (19. 11. 2026), všechny do 2035.", "mo_caslav26", "f35", "f35"],
   ["L-159 ALCA", "Letectvo", "24", "ČR", "ok", "Lehký bitevník a cvičný letoun; dočasně v Náměšti. Dlouhodobě je mají nahradit drony.", "nv_caslav", "l159", "l159"],
   ["Embraer C-390", "Letectvo", "2", "Brazílie", "ord", "11,3 mld Kč. První přistál v Praze 6. 7. 2026, druhý 2027–2028.", "av_c390", "c390", "c390"],
   ["CASA C-295", "Letectvo", "4", "Španělsko", "ok", "Taktický transport, Kbely.", "wiki", "c295", "c295"],
@@ -266,14 +272,14 @@ ACR.ORG = {
 ACR.PROJ = [
   ["2023 → 2035", "F-35A Lightning II", "24 stíhaček páté generace. Prvních 12 se vyrobí v USA, dalších 12 v italském Cameri. Do jejich příchodu slouží Gripeny.", "~106 mld", "bez infrastruktury", "nv_caslav"],
   ["2023 → 2030", "CV90 MkIV", "246 pásových BVP v 7 verzích pro 7. mb. Většina vzniká ve VOP CZ v Šenově; nejméně 40 % hodnoty pro český průmysl.", "59,7 mld", "s DPH", "ed_cv90"],
-  ["2025 → 2031", "Leopard 2A8", "44 tanků první fáze bez tendru, opce na dalších 14 a 17–19 podpůrných verzí. Rezerva 5 mld Kč na inflaci a kurz.", "34,25 mld", "s DPH", "ctk_2a8"],
+  ["2025 → 2031", "Leopard 2A8", "44 tanků první fáze bez tendru, opce na dalších 14 a 17–19 podpůrných verzí. Rezerva 5 mld Kč na inflaci a kurz. Z první půjčky SAFE má na tanky jít 20 mld Kč (ČT24, 25. 11. 2026).", "34,25 mld", "s DPH", "ctk_2a8"],
   ["2024 → 2026", "Leopard 2A4", "Přechodné řešení: 28 tanků od Německa jako kompenzace za pomoc Ukrajině a 14 dokoupených.", "~3,9 mld", "nákup 14 ks (161 mil. €)", "fo_2a4"],
   ["2021 → 2028", "CAESAR 8×8 CZ", "62 samohybných houfnic 155 mm na podvozku Tatra. Zaplaceno přes 7,2 mld Kč záloh, ani jeden kus dodán; jedná se o penále.", "10,3 mld", "celkem", "ed_caesar"],
   ["2021 → 2028", "SPYDER", "4 baterie PVO krátkého a středního dosahu, vozidla kompletována v Česku (VTÚ, Retia).", "~14 mld", "", "e15_vyzbroj"],
-  ["2026 → ?", "SPYDER All-in-One", "4 další systémy PVO; samostatná smlouva by podle MO (27. 10. 2026) mohla být podepsána na přelomu 2026/2027, projekt připraven za 11 měsíců. Premiér Babiš 18. 11. 2026 v Izraeli uvedl, že ČR má nabídku na Spyder All-in-One od firmy Rafael.", "—", "nezveřejněno", "ctk_cv90d"],
+  ["2026 → ?", "SPYDER All-in-One", "4 další systémy PVO; samostatná smlouva by podle MO (27. 10. 2026) mohla být podepsána na přelomu 2026/2027, projekt připraven za 11 měsíců. Premiér Babiš 18. 11. 2026 v Izraeli uvedl, že ČR má nabídku na Spyder All-in-One od firmy Rafael. Podle MO (24. 11. 2026) se smlouva podepíše na přelomu roku, pokud izraelská strana nejdříve splní závazky z původního kontraktu.", "—", "nezveřejněno", "mo_pvo_pr"],
   ["2025 → 2035", "Gripen – prodloužení", "Pronájem 12 letounů do 2035 jako most k F-35.", "16,7 mld", "+ ~4 mld modernizace", "fb_gripen"],
   ["2024 → 2028", "Embraer C-390", "2 střední transportní letouny, první dodán 7/2026.", "11,3 mld", "", "av_c390"],
-  ["2026 → 2028", "Rekonstrukce Čáslavi", "Příprava základny pro F-35; až 1,6 mld Kč může uhradit NATO.", "5,33 mld", "bez DPH", "nv_caslav"],
+  ["2026 → 2028", "Rekonstrukce Čáslavi", "Příprava základny pro F-35; 1,6 mld Kč MO získalo z programu NATO NSIP (ministr Zůna, 24. 11. 2026).", "5,33 mld", "bez DPH", "mo_vs26"],
   ["2026 → 2028", "Drony", "3 000 bezpilotních systémů, pět veřejných zakázek.", "—", "nezveřejněno", "sz_drony"]
 ];
 
@@ -288,7 +294,7 @@ ACR.EVENTS = [
   ["2026-11-27", "17.–27. 11. 2026", "Gallant Cheetah 2026", "Polsko, výcvikový prostor Trzebień", "Každoroční cvičení tankových a mechanizovaných jednotek zemí V4 pod vedením polské armády; AČR zastupuje mj. tanková četa 73. tankového praporu s Leopardy 2A4.", "ed_gallant", "akce", "potvrzeno"],
   ["2027-01-01", "1. 1. 2027", "Nový ředitel sekce rozvoje sil MO", "Praha, MO ČR", "Brig. gen. Petr Šnajdárek vystřídá Petra Milčického; sekci komunikačních a informačních systémů po něm převezme plk. Jan Jelínek.", "ed_snajdarek", "milnik", "potvrzeno"],
   ["2027-12-30", "v průběhu 2027", "Zakázka na PVO proti balistickým střelám", "MO ČR", "Ministr Zůna (18. 11. 2026) považuje za reálné začít v roce 2027 vypisovat veřejnou zakázku na systémy schopné zasahovat taktické balistické střely; posuzují se izraelské i evropské systémy, termín závisí na financích a nabídkách.", "ctk_spyderaio", "milnik", "ocekavano", "spyder"],
-  ["2026-12-31", "přelom 2026/2027", "SPYDER All-in-One: podpis smlouvy", "MO ČR", "Možný podpis smlouvy na čtyři další systémy PVO SPYDER All-in-One; cena nezveřejněna.", "ctk_cv90d", "milnik", "ocekavano", "spyder"],
+  ["2026-12-31", "přelom 2026/2027", "SPYDER All-in-One: podpis smlouvy", "MO ČR", "Možný podpis smlouvy na čtyři další systémy PVO SPYDER All-in-One; podle MO (24. 11. 2026) podmíněn tím, že izraelská strana nejdříve splní závazky z původního kontraktu. Cena nezveřejněna.", "mo_pvo_pr", "milnik", "ocekavano", "spyder"],
   ["2026-10-28", "28. 10. 2026", "Den vzniku samostatného Československa", "Praha, Pražský hrad", "Státní svátek: jmenování generálů a vyznamenání prezidentem, slavnostní nástup Hradní stráže.", "zakon245", "vyroci", "potvrzeno", "hradni"],
   ["2026-11-11", "11. 11. 2026", "Den válečných veteránů", "celá republika, Praha – Vítkov", "Významný den; pietní akty AČR a sbírka Českého červeného kříže a spolků veteránů.", "zakon245", "vyroci", "potvrzeno"],
   ["2027-12-31", "v průběhu 2027", "První CV90 MkIV pro 7. mb", "Švédsko / VOP CZ Šenov", "Prvních 10 vozidel CV90 k vojskovým zkouškám mělo přijít v roce 2026; podle MO (27. 10. 2026) budou dodána v průběhu 2027, ministr Zůna podle První zprávy (29. 10.) očekává jaro 2027; důvod nezveřejněn. Jako první je dostane 74. mechanizovaný prapor.", "ctk_cv90d", "milnik", "ocekavano", "cv90"],
@@ -332,13 +338,14 @@ ACR.ISSUES = [
   ["", "Financování koncepce 2040", "Podle koncepce Česko neplní zhruba 70 % aliančních cílů výstavby schopností a u nejnáročnějších zaostává o pět až deset let (ED, 2. 11. 2026). Do roku 2029 počítá s výdaji MO nejméně 2 % HDP, od 2030 s růstem na 3,5 % HDP v roce 2035 (První zprávy, 4. 11.). ODS spočítala, že oproti usnesení předchozí vlády přijde armáda do roku 2035 o 258 mld. Kč, a Černochová upozorňuje, že většina nových opatření protivzdušné a protidronové obrany je rozpočtově nekrytá.", "ed_cernochova40"],
   ["", "Ministr vs. armáda: šéf kybernetických sil", "Ministr Zůna nařídil náčelníkovi GŠ odvolat brig. gen. Radka Harateka, velitele informačních a kybernetických sil, kvůli operacím „Karel“ a „Volby 2025“. Generální štáb rozkaz tehdy nesplnil (15. 10. 2026). Dne 9. 11. 2026 ministr Haratka z funkce odvolal; od prosince bude poradcem náčelníka GŠ Miroslava Hlaváče. Podle Seznam Zpráv má nástupcem být plk. Ivan Mahr.", "ct_haratek"],
   ["", "Rozpočet 2027: rekord, ale 2,04 % HDP", "Návrh kapitoly MO 190,9 mld Kč je o 23 % vyšší než 2026, obranné výdaje ale dosahují jen 2,04 % HDP, zatímco haagský závazek NATO míří k 3,5 % jádrových výdajů do 2035. Ministr sám upozorňuje na zpoždění podepsaných zakázek.", "ed_rozp27"],
+  ["", "Hlaváč: 2 % HDP jsou limit", "Náčelník GŠ na velitelském shromáždění 24. 11. 2026 uvedl, že při výdajích 2 % HDP armáda naráží na své limity a nové projekty bude rozvíjet obtížně; koncepce 2040 počítá se 2 % HDP do roku 2029 a s růstem až od 2030. Ministr Zůna zároveň hlásil ambici 38 000 vojáků do 2040, bývalá ministryně Černochová ji označila za zcela mimo realitu.", "ctk_vs26"],
   ["", "CAESAR: zaplaceno 7,2 mld, dodáno nic", "První čtyři houfnice měly přijít v dubnu 2026. Kontrolní zkoušky odhalily nedostatky (mj. elektromagnetické záření v kabinách), vojskové zkoušky nezačaly, zařazení se posouvá na 2028. Ministr dává přednost dodání před zrušením smlouvy.", "ct_caesar26"],
   ["", "Ekologická zátěž na Šumavě", "Armáda zabezpečila kontaminované území v bývalém vojenském prostoru Dobrá Voda a podle MO (18. 11. 2026) k 1. 11. splnila všechny kroky k přípravě sanace: lokalita je oplocená, elektronicky sledovaná a částečně odvodněná, ostrahu drží Vojenské lesy a statky. Sanační firmu vybere Správa NP Šumava s procesní podporou MO a odbornou MŽP.", "mo_sumava"],
   ["w", "Zrušený tendr na obrněnce za 25 mld", "Po osmi letech příprav MO zrušilo zakázku na 185 čtyřkolových obrněnců pro ženisty, zdravotníky, speciální síly a Vojenskou policii (až 24,7 mld Kč) z „ekonomických důvodů“. Nový tendr zatím není.", "ns_mrap"],
   ["w", "Nábor: rekord, ale počty se liší", "Ministr hlásil téměř 3 000 nových vojáků (celý rezort), armáda samotná do 20. 8. přijala 2 394 a čistě přibylo 1 875. Premiér chce rychlejší růst než 32 000 vojáků do 2040.", "ir_nabor26"],
   ["w", "Havárie Venomu v Náměšti", "V červenci 2026 se při přistání zřítil UH-1Y Venom, zemřela vojákyně a čtyři lidé byli zraněni. Provoz všech H-1 byl na měsíc pozastaven; policie případ prověřuje jako obecné ohrožení z nedbalosti.", "ctk_venom"],
   ["w", "Nákupy bez tendru", "F-35, Leopard 2A8 i CV90 pořízeny mezivládními dohodami nebo jednacím řízením. Kritici upozorňují na cenu a transparentnost, zastánci na rychlost a interoperabilitu.", "ctk_2a8"],
-  ["w", "Mezera v letectvu", "Rekonstrukce Čáslavi vyhnala letadla do Pardubic a Náměšti; Gripeny se po roce 2027 zmenší na 12 kusů, F-35 budou v Česku od 2031.", "nv_caslav"],
+  ["w", "Mezera v letectvu", "Rekonstrukce Čáslavi vyhnala letadla do Pardubic a Náměšti; Gripeny se po roce 2027 zmenší na 12 kusů, F-35 přiletí do Čáslavi podle MO nejdříve koncem roku 2031 (19. 11. 2026); obce z okolí řeší hluk a kompenzace.", "mo_caslav26"],
   ["n", "Aktivní záloha", "Poslední zveřejněný stav 4 849 záložníků proti původnímu cíli 10 000 do 2030; zveřejněná koncepce 2040 milník 2030 vypustila a ponechává nábor nejméně 1 000 záložníků ročně (ČTK, 11. 11. 2026), do roku 2040 počítá s 15 000. Od 10/2025 vzniká 14 praporů územní obrany u krajských velitelství.", "az_info26"],
   ["n", "Podpora Ukrajiny", "Česko už na muniční iniciativu finančně nepřispívá, jen ji administrativně zajišťuje; počet přispívajících států klesl z 18 na 9. Od vzniku iniciativa dodala zhruba 4,4 milionu kusů velkorážové munice.", "e24_mi"]
 ];
