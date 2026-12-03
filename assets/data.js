@@ -4,7 +4,7 @@
  */
 window.ACR = {};
 
-ACR.UPDATED = "26. 11. 2026";
+ACR.UPDATED = "3. 12. 2026";
 
 ACR.SOURCES = {
   mo_pocty: ["MO ČR – odpověď na žádost o informace: počty vojáků (11/2025, PDF)", "https://statnisluzba.mo.gov.cz/sites/statnisluzba/files/2025-11/Po%C4%8Dty%20voj%C3%A1k%C5%AF.pdf"],
@@ -92,6 +92,12 @@ ACR.SOURCES = {
   ctk_vs26: ["ČTK (24. 11. 2026): armáda bude při rozpočtu 2 % HDP stěží rozvíjet nové projekty, řekl Hlaváč", "https://www.ceskenoviny.cz/zpravy/armada-bude-pri-rozpoctu-2-hdp-stezi-rozvijet-nove-projekty-rekl-hlavac/2905715"],
   mo_pvo_pr: ["MO ČR (24. 11. 2026): Na pravou míru – protivzdušná obrana není PR akce", "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/na-pravou-miru:-protivzdusna-obrana-neni-pr-akce--ale-plan-rozlozeny-v-case-i-rozpoctu-266952/"],
   ctk_roboti: ["ČTK (24. 11. 2026): armáda testuje na Přerovsku pozemní roboty", "https://www.ceskenoviny.cz/zpravy/armada-testuje-na-prerovsku-pozemni-roboty-bude-tam-cvicit-operatory/2905945"],
+  mo_safe2: ["MO ČR (30. 11. 2026): Česká republika odeslala Evropské komisi přihlášku k půjčce SAFE", "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/ceska-republika-odeslala-evropske-komisi-prihlasku-k-pujcce-safe-266975/"],
+  mo_t72: ["MO ČR (2. 12. 2026): Vyřazení tanků T-72M4CZ z výzbroje armády nikdo nebrzdí", "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/vyrazeni-tanku-t-72m4cz-z-vyzbroje-armady-nikdo-nebrzdi-267052/"],
+  ctk_pavel_zuna: ["ČTK (29. 11. 2026): Pavel vnímá působení Zůny jako destruktivní, ministr kritiku odmítl", "https://www.ceskenoviny.cz/zpravy/pavel-vnima-pusobeni-zuny-jako-destruktivni-ministr-kritiku-odmitl/2908277"],
+  sz_hlavac_ua: ["Seznam Zprávy (27. 11. 2026): Zůna znovu zatrhl Hlaváčovi cestu na Ukrajinu", "https://www.seznamzpravy.cz/clanek/321606"],
+  mo_pavel_reakce: ["MO ČR (1. 12. 2026): reakce na výroky prezidenta k personálním opatřením", "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/veta:-_plnime-programove-prohlaseni-vlady_--stale-dostacuje-a-urcite-plati-267027/"],
+  mise_pol_konec: ["MISE AČR (1. 12. 2026): Vrtulníkáři končí misi v Polsku", "https://mise.mo.gov.cz/aktualni-mise/pol/zpravodajstvi/zahranicni-premiera-venomu-a-viperu-v-ceskych-barvach--vrtulnikari-konci-misi-v-polsku-267016/"],
   ct_safe2: ["ČT24 (25. 11. 2026): vláda schválila zapojení Česka do druhé fáze programu SAFE", "https://ct24.ceskatelevize.cz/clanek/domaci/vlada-schvalila-zapojeni-ceska-do-druhe-faze-programu-safe-oznamil-zuna-379896"],
   wiki: ["Wikipedie: Armáda České republiky", "https://cs.wikipedia.org/wiki/Arm%C3%A1da_%C4%8Cesk%C3%A9_republiky"]
 };
@@ -148,7 +154,7 @@ ACR.AREAS = [
 ACR.TECH = [
   ["Leopard 2A4", "Tanky", "42", "Německo / Švýcarsko", "ok", "28 jako kompenzace od Německa za tanky pro Ukrajinu, 14 dokoupeno (ex-švýcarské, ~161 mil. €). Flotila kompletní od 7/2026 u 73. tpr Přáslavice; k tomu 2 vyprošťovací Büffel 3.", "vepozs_2a4", "leopard2a4", "leopard2"],
   ["Leopard 2A8", "Tanky", "44", "Německo", "ord", "Smlouva 11. 9. 2025, 34,25 mld Kč s DPH. První tanky 2028, dodávky do 2031. S opcemi a podpůrnými verzemi 61–77 kusů.", "ctk_2a8", "leopard2a8", "leopard2a8"],
-  ["T-72M4CZ", "Tanky", "~30", "ČR (modernizace)", "old", "Dosluhují, provozuschopná je jen část.", "e15_vyzbroj", "t72", "t72cz"],
+  ["T-72M4CZ", "Tanky", "~30", "ČR (modernizace)", "old", "Dosluhují, provozuschopná je jen část. Náčelník GŠ dostal 16. 7. 2026 úkol připravit pro vládu materiál k vyřazení nepotřebných tanků, návrh na výjimku z podmínky trvalé nepotřebnosti předložil 3. 9. 2026; o prodeji či předání (podle Seznam Zpráv asi 30 kusů Ukrajině) rozhodne vláda (MO, 2. 12. 2026).", "mo_t72", "t72", "t72cz"],
   ["CV90 MkIV", "Bojová vozidla", "246", "Švédsko / ČR", "ord", "59,7 mld Kč, 7 verzí; 39 kusů ze Švédska, 207 z VOP CZ. Žádné převzato; česká konfigurace poprvé představena na Future Forces Forum 21. 10. 2026. Prvních 10 vozidel pro vojskové zkoušky se podle MO (27. 10. 2026) posouvá z roku 2026 do průběhu 2027 (ministr očekává jaro 2027), výrobce má hotových prvních 5. Zařazení kolem roku 2030 (HN, 13. 10.). Společný řídicí výbor MO a BAE Systems Hägglunds (týden od 2. 11., prohlášení 16. 11. 2026) potvrdil zpoždění; prioritou je dokončit testování, BAE připravuje výcvikový kurz pro 7. mb a navrhuje předat VOP CZ další technologie.", "ctk_cv90d", "cv90", "cv90"],
   ["BVP-2", "Bojová vozidla", "~200", "ČSSR", "old", "40 let stará vozidla, nahradí je CV90.", "e15_vyzbroj", "bvp2", "bmp2"],
   ["Pandur II 8×8", "Bojová vozidla", "127", "Rakousko / ČR", "ok", "107 z roku 2006 (72 bojových s věží RCWS-30) + 20 velitelských a spojovacích. Nemodernizují se; připravuje se náhrada až 250 vozidly (Pandur EVO, Patria, Boxer).", "hn_akvizice", "pandur", "pandur2"],
@@ -164,7 +170,7 @@ ACR.TECH = [
   ["Embraer C-390", "Letectvo", "2", "Brazílie", "ord", "11,3 mld Kč. První přistál v Praze 6. 7. 2026, druhý 2027–2028.", "av_c390", "c390", "c390"],
   ["CASA C-295", "Letectvo", "4", "Španělsko", "ok", "Taktický transport, Kbely.", "wiki", "c295", "c295"],
   ["UH-1Y Venom", "Vrtulníky", "10", "USA", "ok", "8 nakoupeno + 2 darem od USA. V červenci 2026 se jeden zřítil v Náměšti (1 mrtvá, 4 zranění); provoz H-1 obnoven od konce srpna.", "ctk_venom", "venom", "venom"],
-  ["AH-1Z Viper", "Vrtulníky", "10", "USA", "ok", "4 nakoupeny + 6 darem od USA. Nahradily Mi-24/35. Rotace ~100 vojáků v Polsku (Heli Unit).", "ct_h1", "viper", "viper"],
+  ["AH-1Z Viper", "Vrtulníky", "10", "USA", "ok", "4 nakoupeny + 6 darem od USA. Nahradily Mi-24/35. Mise Heli Unit v Polsku (9/2025–11/2026, postupně ~500 vojáků) skončila koncem listopadu 2026 (MISE AČR, 1. 12. 2026).", "ct_h1", "viper", "viper"],
   ["Mi-171Š", "Vrtulníky", "~16", "Rusko", "old", "Transportní; po modernizaci slouží nejméně do 2035, náhrada se připravuje.", "hn_akvizice", "mi171", "mi17"],
   ["W-3A Sokol", "Vrtulníky", "~10", "Polsko", "ok", "Pátrání a záchrana, doprava.", "wiki", "w3a", "w3"],
   ["CZ BREN 2 / CZ P-10 C", "Ruční zbraně", "—", "ČR", "ok", "Standardní útočná puška a pistole AČR; podrobně v sekci Pěchotní výzbroj.", "vepozs_zbrane", "w_bren2", "bren2"],
@@ -294,6 +300,7 @@ ACR.EVENTS = [
   ["2026-11-27", "17.–27. 11. 2026", "Gallant Cheetah 2026", "Polsko, výcvikový prostor Trzebień", "Každoroční cvičení tankových a mechanizovaných jednotek zemí V4 pod vedením polské armády; AČR zastupuje mj. tanková četa 73. tankového praporu s Leopardy 2A4.", "ed_gallant", "akce", "potvrzeno"],
   ["2027-01-01", "1. 1. 2027", "Nový ředitel sekce rozvoje sil MO", "Praha, MO ČR", "Brig. gen. Petr Šnajdárek vystřídá Petra Milčického; sekci komunikačních a informačních systémů po něm převezme plk. Jan Jelínek.", "ed_snajdarek", "milnik", "potvrzeno"],
   ["2027-12-30", "v průběhu 2027", "Zakázka na PVO proti balistickým střelám", "MO ČR", "Ministr Zůna (18. 11. 2026) považuje za reálné začít v roce 2027 vypisovat veřejnou zakázku na systémy schopné zasahovat taktické balistické střely; posuzují se izraelské i evropské systémy, termín závisí na financích a nabídkách.", "ctk_spyderaio", "milnik", "ocekavano", "spyder"],
+  ["2026-12-31", "prosinec 2026", "SAFE 2. kolo: alokace pro státy", "Evropská komise", "ČR 30. 11. 2026 odeslala nezávaznou přihlášku do 2. kola půjčky SAFE s projekty za více než 2,32 mld € (PVO a protidronová obrana, CV90, munice, drony pro policii). Konkrétní výši půjček má EU vyhlásit během prosince; ve 2. kole je k dispozici přes 21 mld €.", "mo_safe2", "milnik", "ocekavano", null],
   ["2026-12-31", "přelom 2026/2027", "SPYDER All-in-One: podpis smlouvy", "MO ČR", "Možný podpis smlouvy na čtyři další systémy PVO SPYDER All-in-One; podle MO (24. 11. 2026) podmíněn tím, že izraelská strana nejdříve splní závazky z původního kontraktu. Cena nezveřejněna.", "mo_pvo_pr", "milnik", "ocekavano", "spyder"],
   ["2026-10-28", "28. 10. 2026", "Den vzniku samostatného Československa", "Praha, Pražský hrad", "Státní svátek: jmenování generálů a vyznamenání prezidentem, slavnostní nástup Hradní stráže.", "zakon245", "vyroci", "potvrzeno", "hradni"],
   ["2026-11-11", "11. 11. 2026", "Den válečných veteránů", "celá republika, Praha – Vítkov", "Významný den; pietní akty AČR a sbírka Českého červeného kříže a spolků veteránů.", "zakon245", "vyroci", "potvrzeno"],
@@ -338,6 +345,7 @@ ACR.ISSUES = [
   ["", "Financování koncepce 2040", "Podle koncepce Česko neplní zhruba 70 % aliančních cílů výstavby schopností a u nejnáročnějších zaostává o pět až deset let (ED, 2. 11. 2026). Do roku 2029 počítá s výdaji MO nejméně 2 % HDP, od 2030 s růstem na 3,5 % HDP v roce 2035 (První zprávy, 4. 11.). ODS spočítala, že oproti usnesení předchozí vlády přijde armáda do roku 2035 o 258 mld. Kč, a Černochová upozorňuje, že většina nových opatření protivzdušné a protidronové obrany je rozpočtově nekrytá.", "ed_cernochova40"],
   ["", "Ministr vs. armáda: šéf kybernetických sil", "Ministr Zůna nařídil náčelníkovi GŠ odvolat brig. gen. Radka Harateka, velitele informačních a kybernetických sil, kvůli operacím „Karel“ a „Volby 2025“. Generální štáb rozkaz tehdy nesplnil (15. 10. 2026). Dne 9. 11. 2026 ministr Haratka z funkce odvolal; od prosince bude poradcem náčelníka GŠ Miroslava Hlaváče. Podle Seznam Zpráv má nástupcem být plk. Ivan Mahr.", "ct_haratek"],
   ["", "Rozpočet 2027: rekord, ale 2,04 % HDP", "Návrh kapitoly MO 190,9 mld Kč je o 23 % vyšší než 2026, obranné výdaje ale dosahují jen 2,04 % HDP, zatímco haagský závazek NATO míří k 3,5 % jádrových výdajů do 2035. Ministr sám upozorňuje na zpoždění podepsaných zakázek.", "ed_rozp27"],
+  ["", "Prezident vs. ministr obrany", "Prezident Pavel 29. 11. 2026 v Nedělní debatě ČT označil působení ministra Zůny za destruktivní; vytkl mu personální kroky (odvolání gen. Haratka), opakované bránění náčelníkovi GŠ Hlaváčovi v cestě na Ukrajinu (podle Seznam Zpráv 27. 11. podruhé po září) a tvrzení, že 2 % HDP na obranu stačí. Zůna kritiku odmítl, MO (1. 12.) uvedlo, že personální procesy začaly za minulé vlády.", "ctk_pavel_zuna"],
   ["", "Hlaváč: 2 % HDP jsou limit", "Náčelník GŠ na velitelském shromáždění 24. 11. 2026 uvedl, že při výdajích 2 % HDP armáda naráží na své limity a nové projekty bude rozvíjet obtížně; koncepce 2040 počítá se 2 % HDP do roku 2029 a s růstem až od 2030. Ministr Zůna zároveň hlásil ambici 38 000 vojáků do 2040, bývalá ministryně Černochová ji označila za zcela mimo realitu.", "ctk_vs26"],
   ["", "CAESAR: zaplaceno 7,2 mld, dodáno nic", "První čtyři houfnice měly přijít v dubnu 2026. Kontrolní zkoušky odhalily nedostatky (mj. elektromagnetické záření v kabinách), vojskové zkoušky nezačaly, zařazení se posouvá na 2028. Ministr dává přednost dodání před zrušením smlouvy.", "ct_caesar26"],
   ["", "Ekologická zátěž na Šumavě", "Armáda zabezpečila kontaminované území v bývalém vojenském prostoru Dobrá Voda a podle MO (18. 11. 2026) k 1. 11. splnila všechny kroky k přípravě sanace: lokalita je oplocená, elektronicky sledovaná a částečně odvodněná, ostrahu drží Vojenské lesy a statky. Sanační firmu vybere Správa NP Šumava s procesní podporou MO a odbornou MŽP.", "mo_sumava"],

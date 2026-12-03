@@ -3,13 +3,14 @@
  * Pravidla úprav: AGENT.md. Nic nedomýšlej.
  */
 window.MISE = {};
-MISE.UPDATED = "26. 11. 2026";
+MISE.UPDATED = "3. 12. 2026";
 
 MISE.SOURCES = {
   lit: ["mise.mo.gov.cz: Litva", "https://mise.mo.gov.cz/aktualni-mise/lit/litva-243307/"],
   lat: ["mise.mo.gov.cz: Pobaltí – Lotyšsko a Litva", "https://mise.mo.gov.cz/aktualni-mise/ll/ll/pobalti--lotyssko-a-litva-144960/"],
   svk: ["mise.mo.gov.cz: Slovensko", "https://mise.mo.gov.cz/aktualni-mise/slovensko/slovensko--234572/"],
   pol: ["mise.mo.gov.cz: Polsko", "https://mise.mo.gov.cz/aktualni-mise/pol/polsko-248802/"],
+  pol_konec: ["MISE AČR (1. 12. 2026): Vrtulníkáři končí misi v Polsku", "https://mise.mo.gov.cz/aktualni-mise/pol/zpravodajstvi/zahranicni-premiera-venomu-a-viperu-v-ceskych-barvach--vrtulnikari-konci-misi-v-polsku-267016/"],
   mfo: ["mise.mo.gov.cz: Sinaj (MFO)", "https://mise.mo.gov.cz/aktualni-mise/sinaj/sinaj-mfo---multinational-force-and-observers-226520/"],
   undof: ["mise.mo.gov.cz: Golanské výšiny (UNDOF)", "https://mise.mo.gov.cz/aktualni-mise/undof/the-united-nations-disengagement-observer-force---undof-224983/"],
   eufor: ["mise.mo.gov.cz: BiH (EUFOR Althea)", "https://mise.mo.gov.cz/aktualni-mise/althea/bosna-a-hercegovina-eufor---althea-225203/"],
@@ -30,7 +31,7 @@ MISE.SOURCES = {
 
 /* KPI */
 MISE.KPI = [
-  {lbl: "Na východním křídle teď", v: "~437", d: "vojáků ve čtyřech operacích (Slovensko, Polsko, Litva, Lotyšsko); číslo se mění s rotacemi", date: "k 10. 6. 2026", src: "mandat2"},
+  {lbl: "Na východním křídle teď", v: "~437", d: "vojáků ve čtyřech operacích (Slovensko, Polsko, Litva, Lotyšsko); číslo se mění s rotacemi. Heli Unit v Polsku misi ukončila koncem 11/2026 (MISE AČR, 1. 12. 2026)", date: "k 10. 6. 2026", src: "mandat2"},
   {lbl: "Strop mandátu 2027–2028", v: "1 600", d: "vojáků na východním křídle v devíti zemích (dosud 2 000 v osmi); nově Finsko", date: "od 1. 1. 2027", src: "mandat2"},
   {lbl: "Model sil NATO", v: "11 000", d: "osob vyčleněných do pohotovostních sil NATO (dosud 10 100)", date: "od 2027", src: "mandat2"},
   {lbl: "Vystřídalo se v roce 2025", v: "1 732", d: "příslušníků AČR a 25 aktivních záloh; výdaje 943,4 mil. Kč, z toho 85,4 mil. na výcvik Ukrajinců", date: "2025", src: "mandat"},
@@ -43,7 +44,6 @@ MISE.NOW = [
   ["lit", "eFP / mnohonárodní brigáda NATO", "Litva – Rukla", 55.07, 24.37, "2018", "8. úkolové uskupení na bázi průzkumné roty 102. průzkumného praporu (Prostějov).", "průzkumná vozidla IVECO a Kajman", "nezveřejněno (v rámci stropu východního křídla)", "07/2026 – 01/2027", "lit", null, "ok"],
   ["lat", "eFP / mnohonárodní brigáda NATO", "Lotyšsko – Ādaži", 57.08, 24.32, "2018 (návrat 1/2026)", "Ženijní úkolový oddíl na bázi 153. ženijního praporu (Olomouc) a 1. jednotka logistické podpory.", "univerzální dokončovací stroj UDS, rypadlo-nakladače JCB", "nezveřejněno", "07/2026 – 01/2027", "lat", "m_lat", "ok"],
   ["svk", "Mnohonárodní brigádní uskupení Slovensko", "Slovensko – VÚ Lešť", 48.37, 19.32, "2022", "9. úkolové uskupení na bázi 42. mechanizovaného praporu (Tábor); ČR byla do 6/2024 vedoucí zemí, nyní druhý největší přispěvatel.", "kolová BVP Pandur II 8×8", "téměř 200 předsunutě, další v pohotovosti v ČR", "od 6/2026 (9. rotace)", "svk", "m_svk", "ok"],
-  ["pol", "Heli Unit – ochrana vzdušného prostoru", "Polsko – východní hranice", 51.2, 22.9, "9/2025", "6. úkolové uskupení, jádro z 22. základny vrtulníkového letectva (Náměšť).", "vrtulníky AH-1Z Viper", "přibližně 100", "07/2026 – 10/2026; jedná se o prodloužení", "pol", "viper", "ok"],
   ["mfo", "MFO – Mnohonárodní síly a pozorovatelé", "Egypt – Sinaj", 31.1, 34.1, "2009 (letka od 2013)", "30. letecká jednotka, 18. úkolové uskupení; důstojníci ve velitelství.", "letoun CASA C-295M", "nezveřejněno", "08/2026 – 08/2027", "mfo", "c295", "ok"],
   ["undof", "UNDOF (OSN)", "Sýrie – Camp Faouar, Golany", 33.36, 35.86, "2015", "11. skupina ve štábu mise: výcvik, plánování, zpravodajství, styční důstojníci.", "—", "malá skupina štábních důstojníků", "07/2026 – 07/2027", "undof", null, "ok"],
   ["eufor", "EUFOR Althea (EU)", "Bosna a Hercegovina – Sarajevo (Butmir)", 43.82, 18.33, "2010 (znovu)", "24. skupina: dohled nad sklady zbraní a munice, ochrana sil.", "—", "jednotky důstojníků", "11/2025 – 12/2026", "eufor", null, "ok"],
@@ -69,5 +69,6 @@ MISE.PAST = [
   ["Winter Race", "2005–2006", "Pákistán", 34.4, 73.5, "29", "Pomoc po zemětřesení.", "—", "vhu", null],
   ["Mali – EUTM, MINUSMA, Takuba", "2013–2022", "Mali", 12.65, -8.0, "~1 700", "Výcvik malijské armády, ochrana, speciální síly.", "—", "doarmady", null],
   ["Inherent Resolve / NMI", "2014–2025", "Irák", 33.3, 44.4, "~2 500 (všechny mise v Iráku)", "Výcvik a poradci, letecký poradní tým.", "—", "doarmady", null],
+  ["Heli Unit – ochrana vzdušného prostoru Polska", "9/2025–11/2026", "Polsko – Biała Podlaska", 52.03, 23.13, "~500 (postupně)", "Jádro z 22. základny vrtulníkového letectva (Náměšť); nejprve tři Mi-171Š, pak UH-1Y Venom a AH-1Z Viper – první zahraniční operační nasazení obou typů. Původně do 9/2026, prodlouženo do konce 11/2026; přes 800 letových hodin.", "—", "pol_konec", "viper"],
   ["Air Policing (Gripeny)", "2009–2022", "Litva, Island, Estonsko", 55.9, 23.4, "~100 na misi", "Baltic Air Policing 2009 a 2012 (Šiauliai), Island 2014–2016, Estonsko 2019 (Ämari), Litva 2022.", "—", "gripen7", "gripen"]
 ];

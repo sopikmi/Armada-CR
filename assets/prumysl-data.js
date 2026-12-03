@@ -3,7 +3,7 @@
  * Pravidla úprav: AGENT.md.
  */
 window.PRU = {};
-PRU.UPDATED = "26. 11. 2026";
+PRU.UPDATED = "3. 12. 2026";
 
 PRU.SOURCES = {
   colt_9m26: ["Colt CZ Group / press.news (26. 11. 2026): výsledky za prvních devět měsíců 2026", "https://press.news/cs/article/241845-colt-cz-group-zvysila-upravenou-ebitda-o-84-9-na-6-3-miliardy-kc-v-prvnich-deviti-mesicich-2026"],
