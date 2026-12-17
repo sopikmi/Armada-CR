@@ -3,7 +3,7 @@
  * Pravidla úprav: AGENT.md. Nic nedomýšlej.
  */
 window.MISE = {};
-MISE.UPDATED = "10. 12. 2026";
+MISE.UPDATED = "17. 12. 2026";
 
 MISE.SOURCES = {
   lit: ["mise.mo.gov.cz: Litva", "https://mise.mo.gov.cz/aktualni-mise/lit/litva-243307/"],
@@ -22,6 +22,8 @@ MISE.SOURCES = {
   mandat: ["CZ Defence (16. 9. 2026): Výbor pro obranu – mandát 2027–2028", "https://www.czdefence.cz/clanek/vybor-pro-obranu-resil-zahranicni-operace-akvizice-i-dalsi-smerovani-armady-klicovy-mandat-osobne-obhajoval-ministr-zuna"],
   ct_mandat_snem: ["ČT24 (8. 12. 2026): mandát misí 2027–2028 se vrací do Sněmovny 15. 12.; Pandury na Slovensku má vystřídat 72. mpr", "https://ct24.ceskatelevize.cz/clanek/domaci/zuna-rezignaci-nezvazuje-odmita-i-vytky-premiera-380315"],
   acr_maur26: ["AČR (3. 12. 2026): náčelník GŠ jednal v Mauritánii o prohloubení vojenské spolupráce", "https://acr.mo.gov.cz/informacni-servis/zpravodajstvi/nacelnik-generalniho-stabu-acr-jednal-v-mauritanii-o-prohloubeni-vojenske-spoluprace-267065/"],
+  mo_mise28: ["MO ČR (15. 12. 2026): Poslanecká sněmovna schválila zahraniční mise armády do roku 2028", "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/poslanecka-snemovna-schvalila-zahranicni-mise-armady-do-roku-2028-267225/"],
+  ir_mise28: ["iROZHLAS / ČTK (15. 12. 2026): Sněmovna schválila plán misí, strop na východním křídle 1 600", "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-plan-zahranicnich-misi-pocet-vojaku-na-obranu-vychodniho_2612152014_elv"],
   mandat2: ["Armádní zpravodaj (3. 10. 2026): strop na východním křídle klesá na 1 600", "https://armadnizpravodaj.cz/zpravodajstvi/cesko-snizi-pocet-vojaku-na-vychodnim-kridle-nato-o-400/"],
   mo_vybor: ["MO ČR (16. 9. 2026): výhled zahraničních operací do roku 2028", "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/ministr-zuna-na-snemovnim-vyboru-na-obranu-predstavil-vyhled-zahranicnich-operaci-do-roku-2028-265972/"],
   doarmady: ["Do armády: operační nasazení AČR", "https://doarmady.mo.gov.cz/o-armade/poznejte-armadu/operacni-nasazeni"],
@@ -34,7 +36,7 @@ MISE.SOURCES = {
 /* KPI */
 MISE.KPI = [
   {lbl: "Na východním křídle teď", v: "~437", d: "vojáků ve čtyřech operacích (Slovensko, Polsko, Litva, Lotyšsko); číslo se mění s rotacemi. Heli Unit v Polsku misi ukončila koncem 11/2026 (MISE AČR, 1. 12. 2026)", date: "k 10. 6. 2026", src: "mandat2"},
-  {lbl: "Strop mandátu 2027–2028", v: "1 600", d: "vojáků na východním křídle v devíti zemích (dosud 2 000 v osmi); nově Finsko. Schválil Senát (9/2026), Sněmovna má hlasovat 15. 12. 2026 (ČT24, 8. 12. 2026)", date: "od 1. 1. 2027", src: "mandat2"},
+  {lbl: "Strop mandátu 2027–2028", v: "1 600", d: "vojáků na východním křídle v devíti zemích (dosud 2 000 v osmi); nově Finsko. Schválil Senát (9/2026) a Sněmovna 15. 12. 2026 hlasy všech 170 přítomných poslanců. V misích celkem až 2 091 vojáků v roce 2027 a 2 066 v roce 2028, náklady nejvýše 2,542 a 2,437 mld Kč", date: "od 1. 1. 2027", src: "mo_mise28"},
   {lbl: "Model sil NATO", v: "11 000", d: "osob vyčleněných do pohotovostních sil NATO (dosud 10 100)", date: "od 2027", src: "mandat2"},
   {lbl: "Vystřídalo se v roce 2025", v: "1 732", d: "příslušníků AČR a 25 aktivních záloh; výdaje 943,4 mil. Kč, z toho 85,4 mil. na výcvik Ukrajinců", date: "2025", src: "mandat"},
   {lbl: "Novodobí veteráni", v: "~18 000", d: "evidovaných veteránů zahraničních operací", date: "VHÚ", src: "vhu"},
@@ -45,13 +47,13 @@ MISE.KPI = [
 MISE.NOW = [
   ["lit", "eFP / mnohonárodní brigáda NATO", "Litva – Rukla", 55.07, 24.37, "2018", "8. úkolové uskupení na bázi průzkumné roty 102. průzkumného praporu (Prostějov).", "průzkumná vozidla IVECO a Kajman", "nezveřejněno (v rámci stropu východního křídla)", "07/2026 – 01/2027", "lit", null, "ok"],
   ["lat", "eFP / mnohonárodní brigáda NATO", "Lotyšsko – Ādaži", 57.08, 24.32, "2018 (návrat 1/2026)", "Ženijní úkolový oddíl na bázi 153. ženijního praporu (Olomouc) a 1. jednotka logistické podpory.", "univerzální dokončovací stroj UDS, rypadlo-nakladače JCB", "nezveřejněno", "07/2026 – 01/2027", "lat", "m_lat", "ok"],
-  ["svk", "Mnohonárodní brigádní uskupení Slovensko", "Slovensko – VÚ Lešť", 48.37, 19.32, "2022", "9. úkolové uskupení na bázi 42. mechanizovaného praporu (Tábor); ČR byla do 6/2024 vedoucí zemí, nyní druhý největší přispěvatel.", "kolová BVP Pandur II 8×8", "téměř 200 předsunutě, další v pohotovosti v ČR", "od 6/2026 (9. rotace); dalším má být 72. mechanizovaný prapor (Přáslavice), pokud Sněmovna schválí mandát (ČT24, 8. 12. 2026)", "svk", "m_svk", "ok"],
+  ["svk", "Mnohonárodní brigádní uskupení Slovensko", "Slovensko – VÚ Lešť", 48.37, 19.32, "2022", "9. úkolové uskupení na bázi 42. mechanizovaného praporu (Tábor); ČR byla do 6/2024 vedoucí zemí, nyní druhý největší přispěvatel.", "kolová BVP Pandur II 8×8", "téměř 200 předsunutě, další v pohotovosti v ČR", "od 6/2026 (9. rotace); dalším má být 72. mechanizovaný prapor (Přáslavice) – mandát Sněmovna schválila 15. 12. 2026", "svk", "m_svk", "ok"],
   ["mfo", "MFO – Mnohonárodní síly a pozorovatelé", "Egypt – Sinaj", 31.1, 34.1, "2009 (letka od 2013)", "30. letecká jednotka, 18. úkolové uskupení; důstojníci ve velitelství.", "letoun CASA C-295M", "nezveřejněno", "08/2026 – 08/2027", "mfo", "c295", "ok"],
   ["undof", "UNDOF (OSN)", "Sýrie – Camp Faouar, Golany", 33.36, 35.86, "2015", "11. skupina ve štábu mise: výcvik, plánování, zpravodajství, styční důstojníci.", "—", "malá skupina štábních důstojníků", "07/2026 – 07/2027", "undof", null, "ok"],
-  ["eufor", "EUFOR Althea (EU)", "Bosna a Hercegovina – Sarajevo (Butmir)", 43.82, 18.33, "2010 (znovu)", "24. skupina: dohled nad sklady zbraní a munice, ochrana sil.", "—", "jednotky důstojníků", "11/2025 – 12/2026", "eufor", null, "ok"],
-  ["kfor", "KFOR (NATO)", "Kosovo – Priština", 42.66, 21.16, "1999", "Štábní a policejní příslušníci (Vojenská policie).", "—", "strop 50, od 2028 25", "průběžně", "mandat", null, "ok"],
-  ["eumam", "EUMAM Ukraine (EU) a další výcvik", "výcvik ukrajinských vojáků (v ČR)", 49.28, 16.99, "2022", "Výcvik ukrajinských vojáků; dále až 60 vojáků pro výcvik mimo misi a až 30 pro ochranu diplomatických zájmů na Ukrajině.", "—", "strop 100 (+60, +30)", "průběžně", "mandat", null, "ok"],
-  ["afrika", "Výcvik v Africe", "Mauritánie a Keňa", 18.08, -15.97, "—", "Výcvik místních sil, převážně speciální síly; v Mauritánii výcvik 3. roty speciálních sil od 1/2025, náčelník GŠ tam 30. 11.–2. 12. 2026 jednal o aktivitách na rok 2027 (AČR, 3. 12. 2026).", "—", "strop 50", "průběžně", "mandat", null, "ok"],
+  ["eufor", "EUFOR Althea (EU)", "Bosna a Hercegovina – Sarajevo (Butmir)", 43.82, 18.33, "2010 (znovu)", "24. skupina: dohled nad sklady zbraní a munice, ochrana sil.", "—", "strop 15", "11/2025 – 12/2026", "eufor", null, "ok"],
+  ["kfor", "KFOR (NATO)", "Kosovo – Priština", 42.66, 21.16, "1999", "Štábní a policejní příslušníci (Vojenská policie).", "—", "strop 50, od 2028 25", "průběžně", "mo_mise28", null, "ok"],
+  ["eumam", "EUMAM Ukraine (EU) a další výcvik", "výcvik ukrajinských vojáků (v ČR)", 49.28, 16.99, "2022", "Výcvik ukrajinských vojáků; dále až 60 vojáků pro výcvik mimo misi (dosud 40) a až 30 pro ochranu diplomatických zájmů na Ukrajině (dosud 20). V ČR může být od 2027 na výcviku nejvýše 100 ukrajinských vojáků najednou (dosud 800).", "—", "strop 100 (+60, +30)", "průběžně", "ir_mise28", null, "ok"],
+  ["afrika", "Výcvik v Africe", "Mauritánie a Keňa", 18.08, -15.97, "—", "Výcvik místních sil, převážně speciální síly; v Mauritánii výcvik 3. roty speciálních sil od 1/2025, náčelník GŠ tam 30. 11.–2. 12. 2026 jednal o aktivitách na rok 2027 (AČR, 3. 12. 2026).", "—", "strop 100 (Keňa a Mauritánie, 2027–2028)", "průběžně", "mo_mise28", null, "ok"],
   ["nmk", "Zdravotnický tým", "Severní Makedonie", 41.99, 21.43, "—", "Zdravotnický tým (podle přehledu MO z roku 2025).", "—", "nezveřejněno", "—", "mo_vybor", null, "ok"],
   ["aspides", "EUNAVFOR Aspides a MED (EU)", "Rudé moře / Středomoří – velitelství", 39.64, 22.42, "2024", "Příslušníci ve štábech námořních operací EU.", "—", "jednotky důstojníků", "průběžně", "aspides", null, "ok"],
   ["irak", "NMI a Inherent Resolve", "Irák (nyní z Neapole)", 33.31, 44.36, "2014", "Fyzická přítomnost v Iráku přerušena; čeští vojáci se mise k 3/2026 neúčastní, část personálu NATO pracuje z Neapole.", "—", "0", "přerušeno", "irak", "m_iraq", "paus"]

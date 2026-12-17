@@ -4,7 +4,7 @@
  */
 window.ACR = {};
 
-ACR.UPDATED = "10. 12. 2026";
+ACR.UPDATED = "17. 12. 2026";
 
 ACR.SOURCES = {
   mo_pocty: ["MO ČR – odpověď na žádost o informace: počty vojáků (11/2025, PDF)", "https://statnisluzba.mo.gov.cz/sites/statnisluzba/files/2025-11/Po%C4%8Dty%20voj%C3%A1k%C5%AF.pdf"],
@@ -106,6 +106,15 @@ ACR.SOURCES = {
   ct_zuna_rez: ["ČT24 (8. 12. 2026): Zůna rezignaci nezvažuje, odmítá i výtky premiéra; mandát misí ve Sněmovně 15. 12.", "https://ct24.ceskatelevize.cz/clanek/domaci/zuna-rezignaci-nezvazuje-odmita-i-vytky-premiera-380315"],
   ct_bilance26: ["ČT24 – Bilance (8. 12. 2026): Armáda neplní většinu cílů, vnitřní dluh roste", "https://ct24.ceskatelevize.cz/clanek/domaci/armada-neplni-vetsinu-cilu-vnitrni-dluh-roste-380302"],
   czd_kvacr_vybor: ["CZ Defence (9. 12. 2026): KVAČR 2040 pod lupou – výbor pro obranu 8. 12.", "https://www.czdefence.cz/clanek/kvacr-2040-pod-lupou-poslanci-resili-penize-pro-armadu-i-neplneni-cilu-nato"],
+  ctk_irist: ["ČTK (10. 12. 2026): Obrana podepsala smlouvu na nákup střel IRIS-T pro Gripeny (~1,4 mld Kč, dodání 2029)", "https://www.ceskenoviny.cz/zpravy/obrana-podepsala-smlouvu-na-nakup-strel-pro-gripeny/2909216"],
+  ed_generalove: ["Ekonomický deník (10. 12. 2026): ministerstvo vysvětluje odchody generálů Feixe, Haratka a Hofírka", "https://ekonomickydenik.cz/zuna-vraci-uder-pavlovi-generali/"],
+  dn_platy: ["Deník N (11. 12. 2026): Obrana se chlubí tím, že vojákům přidala", "https://denikn.cz/2286842/obrana-se-chlubi-tim-ze-vojakum-pridala-zuna-pritom-zasluhu-pripsal-minule-vlady"],
+  ed_zuna_rok: ["Ekonomický deník (14. 12. 2026): Zůna bilancoval rok ve funkci, Černochová oponuje", "https://ekonomickydenik.cz/zuna-bilance-vladnuti-cernochova-kritika/"],
+  ctk_pandmun: ["ČTK (14. 12. 2026): Obrana v příštích sedmi letech koupí munici pro Pandury za až 5,5 mld. Kč", "https://www.ceskenoviny.cz/zpravy/2915476"],
+  mo_mise28: ["MO ČR (15. 12. 2026): Poslanecká sněmovna schválila zahraniční mise armády do roku 2028", "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/poslanecka-snemovna-schvalila-zahranicni-mise-armady-do-roku-2028-267225/"],
+  ir_mise28: ["iROZHLAS / ČTK (15. 12. 2026): Sněmovna schválila plán zahraničních misí, strop na východním křídle 1 600", "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-plan-zahranicnich-misi-pocet-vojaku-na-obranu-vychodniho_2612152014_elv"],
+  ctk_rozp27p: ["ČTK (15. 12. 2026): Pavel podepíše státní rozpočet 2027 tento týden", "https://www.ceskenoviny.cz/zpravy/pavel-podepise-statni-rozpocet-tento-tyden-stale-ho-povazuje-za-problematicky/2916188"],
+  ctk_kyber: ["ČTK (16. 12. 2026): Obrana navrhne nasazení až 70 vojáků kvůli kyberútoku na státní správu", "https://www.ceskenoviny.cz/zpravy/obrana-navrhne-nasazeni-az-70-vojaku-kvuli-kyberutoku-na-statni-spravu/2916493"],
   wiki: ["Wikipedie: Armáda České republiky", "https://cs.wikipedia.org/wiki/Arm%C3%A1da_%C4%8Cesk%C3%A9_republiky"]
 };
 
@@ -118,7 +127,7 @@ ACR.KPI = [
   {lbl: "Nábor 2027 – plán", v: "3 550", d: "nových vojáků z povolání; rozpočet počítá s 33 044 místy vojáků", date: "návrh rozpočtu 2027", src: "ed_rozp27"},
   {lbl: "Rozpočet MO 2027 – návrh", v: "190,9 mld Kč", d: "o 36,1 mld Kč (23 %) více než 2026; obranné výdaje celkem 2,04 % HDP; ministr 24. 11. 2026: 191 mld Kč, historicky nejvyšší", date: "návrh 10/2026", src: "ed_rozp27"},
   {lbl: "Investice 2027 – návrh", v: "81,8 mld Kč", d: "programové financování, 42,9 % výdajů MO; v roce 2026 56 mld Kč", date: "návrh 10/2026", src: "ed_rozp27"},
-  {lbl: "Rozpočet MO 2026", v: "154,8 mld Kč", d: "kapitola MO ≈ 1,73 % HDP; vláda vykazuje 184 mld Kč (2,06 % HDP) včetně jiných resortů", date: "2026", src: "sz_drony"}
+  {lbl: "Rozpočet MO 2026", v: "154,8 mld Kč", d: "kapitola MO ≈ 1,73 % HDP; vláda vykazuje 184 mld Kč (2,06 % HDP) včetně jiných resortů; ministr Zůna 14. 12. 2026 odhadl skutečné obranné výdaje za rok 2026 na 164 mld Kč (Ekonomický deník), Bilance ČT 8. 12. uvedla pokles pod 1,9 % HDP", date: "2026", src: "sz_drony"}
 ];
 
 /* vojáci z povolání v rezortu MO, stav k 31. 12. (2025 k 1. 10.) – zdroj mo_pocty */
@@ -222,7 +231,7 @@ ACR.TREATIES = [
   ["2017", "Afilace 4. brn k německé 10. tankové divizi", "afilace", "Deklarace o záměru v rámci Framework Nations Concept: společný výcvik a interoperabilita; brigáda zůstává pod českým velením a nasadit ji lze jen se souhlasem ČR.", "demagog_4brn"],
   ["2025", "7. mb v rámci Mnohonárodní divize Severovýchod", "afilace", "Velitelství 7. mechanizované brigády certifikováno pro působení v divizi NATO MND-NE (Elbląg, Polsko).", "mo_7mb"],
   ["2022", "Mnohonárodní bojové uskupení Slovensko", "mise", "ČR byla do 6/2024 vedoucí zemí, nyní druhý největší přispěvatel (Pandury z 42. mpr).", "https://mise.mo.gov.cz/aktualni-mise/slovensko/slovensko--234572/"],
-  ["2027–2028", "Mandát zahraničních operací", "mandát", "Až 1 600 vojáků na východním křídle NATO v devíti zemích, až 2 000 spojeneckých vojáků na území ČR (ne trvale).", "czd_mandat"],
+  ["2027–2028", "Mandát zahraničních operací", "mandát", "Až 1 600 vojáků na východním křídle NATO v devíti zemích, až 2 000 spojeneckých vojáků na území ČR (ne trvale). Sněmovna schválila 15. 12. 2026 hlasy všech 170 přítomných poslanců, Senát v září 2026.", "mo_mise28"],
   ["—", "Formáty spolupráce", "regionální", "Visegrádská skupina, Slavkovský formát, Bukurešťská devítka a Středoevropská obranná spolupráce (CEDC).", "https://cs.wikipedia.org/wiki/Visegr%C3%A1dsk%C3%A1_skupina"]
 ];
 
@@ -293,7 +302,9 @@ ACR.PROJ = [
   ["2025 → 2035", "Gripen – prodloužení", "Pronájem 12 letounů do 2035 jako most k F-35.", "16,7 mld", "+ ~4 mld modernizace", "fb_gripen"],
   ["2024 → 2028", "Embraer C-390", "2 střední transportní letouny, první dodán 7/2026.", "11,3 mld", "", "av_c390"],
   ["2026 → 2028", "Rekonstrukce Čáslavi", "Příprava základny pro F-35; 1,6 mld Kč MO získalo z programu NATO NSIP (ministr Zůna, 24. 11. 2026).", "5,33 mld", "bez DPH", "mo_vs26"],
-  ["2026 → 2028", "Drony", "3 000 bezpilotních systémů, pět veřejných zakázek.", "—", "nezveřejněno", "sz_drony"]
+  ["2026 → 2028", "Drony", "3 000 bezpilotních systémů, pět veřejných zakázek; ministr Zůna 14. 12. 2026 oznámil uzavření rámcové smlouvy na pořízení až 3 000 dronů (dodavatel a cena nezveřejněny).", "—", "nezveřejněno", "sz_drony"],
+  ["2026 → 2029", "Střely IRIS-T pro Gripeny", "Řízené střely krátkého dosahu vzduch–vzduch od Diehl Defence jako náhrada AIM-9M Sidewinder; smlouva podepsána 10. 12. 2026, dodání v roce 2029. Počet střel MO neuvedlo (dříve plánovalo 40).", "~1,4 mld", "vč. služeb, logistiky a výcviku; DPH neuvedeno", "ctk_irist"],
+  ["2028 → 2033", "Munice 30×173 mm pro Pandur II", "Pět typů nábojů pro kanón Pandurů; sedmiletou rámcovou smlouvu má MO „v nejbližší době“ uzavřít se ZVI (CSG), první dodávky 2028 (informace vládě 14. 12. 2026).", "až 5,5 mld", "bez DPH; smlouva zatím nepodepsána", "ctk_pandmun"]
 ];
 
 /* ---------- AKCE A MILNÍKY do konce 2027 ----------
@@ -314,8 +325,9 @@ ACR.EVENTS = [
   ["2027-12-31", "v průběhu 2027", "První CV90 MkIV pro 7. mb", "Švédsko / VOP CZ Šenov", "Prvních 10 vozidel CV90 k vojskovým zkouškám mělo přijít v roce 2026; podle MO (27. 10. 2026) budou dodána v průběhu 2027, ministr Zůna podle První zprávy (29. 10.) očekává jaro 2027; důvod nezveřejněn. Jako první je dostane 74. mechanizovaný prapor.", "ctk_cv90d", "milnik", "ocekavano", "cv90"],
   ["2027-04-01", "duben 2027", "CAESAR: začátek vojskových zkoušek", "13. dělostřelecký pluk, Jince", "Podle harmonogramu po odstranění nedostatků dodavatelem; zařazení do výzbroje 2028.", "ed_caesar", "milnik", "ocekavano", "caesar"],
   ["2027-01-01", "1. 1. 2027", "Letiště Karlovy Vary přechází pod MO", "Karlovy Vary", "Klíčové smlouvy k převodu jsou podepsány (2. 11. 2026); od 1. 1. 2027 bude letiště v majetku státu – MO a začne sloužit vojenským účelům.", "mo_kvletiste", "milnik", "potvrzeno"],
-  ["2027-01-01", "1. 1. 2027", "Nový mandát zahraničních operací", "východní křídlo NATO", "Strop klesá z 2 000 na 1 600 vojáků, nově i Finsko; příspěvek do Modelu sil NATO roste na 11 000. Senát schválil v září 2026, Sněmovna má hlasovat 15. 12. 2026 (ČT24, 8. 12.); bez schválení nelze po 31. 12. 2026 v operacích pokračovat.", "az_mandat", "milnik", "ocekavano"],
-  ["2026-12-15", "15. 12. 2026", "Sněmovna: mandát zahraničních operací 2027–2028", "Praha, Poslanecká sněmovna", "Mimořádná schůze svolaná předsedou Sněmovny; projednávání plánu misí na roky 2027–2028, který Senát schválil v září. Celkový strop má klesnout z víc než 2 500 na 2 000 vojáků; náčelník GŠ předpokládá schválení.", "ct_zuna_rez", "milnik", "potvrzeno"],
+  ["2027-01-01", "1. 1. 2027", "Nový mandát zahraničních operací", "východní křídlo NATO", "Strop klesá z 2 000 na 1 600 vojáků, nově i Finsko; příspěvek do Modelu sil NATO roste na 11 000; v misích celkem až 2 091 vojáků v roce 2027. Senát schválil v září 2026, Sněmovna 15. 12. 2026 hlasy všech 170 přítomných poslanců.", "mo_mise28", "milnik", "potvrzeno"],
+  ["2026-12-15", "15. 12. 2026", "Sněmovna: mandát zahraničních operací 2027–2028", "Praha, Poslanecká sněmovna", "Mimořádná schůze svolaná předsedou Sněmovny; projednávání plánu misí na roky 2027–2028, který Senát schválil v září. Plán schválen hlasy všech 170 přítomných poslanců (potřeba 101); doprovodné usnesení opozice neprošlo.", "mo_mise28", "milnik", "potvrzeno"],
+  ["2026-12-21", "21. 12. 2026", "Vláda: nasazení vojáků po kyberútoku", "Praha, Úřad vlády", "Kabinet má projednat nařízení, které umožní nasazení až 70 vojáků v činné službě při odstraňování následků kybernetického útoku na systémy ministerstva vnitra do 31. 3. 2027 (náčelník GŠ, 16. 12. 2026).", "ctk_kyber", "milnik", "ocekavano"],
   ["2027-01-01", "1. 1. 2027", "Nová kolektivní smlouva MO", "resort MO", "Nahrazuje smlouvu z roku 2022; mj. pět dnů placeného volna jednou za pět let pro zaměstnance s nejméně 15 lety praxe a tři dny na osobní a rodinné záležitosti.", "mo_ks27", "milnik", "potvrzeno"],
   ["2027-01-31", "leden 2027", "Premiér Babiš na ministerstvu obrany", "Praha, MO ČR", "Premiér si chce vyhradit celý den a s ministrem a náčelníkem GŠ probrat priority a rozpočet (po jednání s prezidentem 4. 12. 2026). Přesné datum nezveřejněno.", "ct_babis_zuna", "akce", "ocekavano"],
   ["2027-05-26", "26.–28. 5. 2027", "IDET 2027", "Brno, Výstaviště", "Mezinárodní veletrh obranné a bezpečnostní techniky, souběžně PYROS a ISET.", "idet27", "akce", "potvrzeno", "spyder"],
@@ -361,7 +373,7 @@ ACR.ISSUES = [
   ["", "CAESAR: zaplaceno 7,2 mld, dodáno nic", "První čtyři houfnice měly přijít v dubnu 2026. Kontrolní zkoušky odhalily nedostatky (mj. elektromagnetické záření v kabinách), vojskové zkoušky nezačaly, zařazení se posouvá na 2028. Ministr dává přednost dodání před zrušením smlouvy.", "ct_caesar26"],
   ["", "Ekologická zátěž na Šumavě", "Armáda zabezpečila kontaminované území v bývalém vojenském prostoru Dobrá Voda a podle MO (18. 11. 2026) k 1. 11. splnila všechny kroky k přípravě sanace: lokalita je oplocená, elektronicky sledovaná a částečně odvodněná, ostrahu drží Vojenské lesy a statky. Sanační firmu vybere Správa NP Šumava s procesní podporou MO a odbornou MŽP.", "mo_sumava"],
   ["w", "Zrušený tendr na obrněnce za 25 mld", "Po osmi letech příprav MO zrušilo zakázku na 185 čtyřkolových obrněnců pro ženisty, zdravotníky, speciální síly a Vojenskou policii (až 24,7 mld Kč) z „ekonomických důvodů“. Nový tendr zatím není.", "ns_mrap"],
-  ["w", "Nábor: rekord, ale počty se liší", "Ministr hlásil téměř 3 000 nových vojáků (celý rezort), armáda samotná do 20. 8. přijala 2 394 a čistě přibylo 1 875. Premiér chce rychlejší růst než 32 000 vojáků do 2040.", "ir_nabor26"],
+  ["w", "Nábor: rekord, ale počty se liší", "Ministr hlásil téměř 3 000 nových vojáků (celý rezort), armáda samotná do 20. 8. přijala 2 394 a čistě přibylo 1 875. Ve výroční bilanci 14. 12. 2026 Zůna uvedl 4 284 získaných profesionálních vojáků, z toho 3 839 s nástupem v roce 2026 a 445 v lednu 2027 (Ekonomický deník); čistý přírůstek neuvedl. Premiér chce rychlejší růst než 32 000 vojáků do 2040.", "ir_nabor26"],
   ["w", "Havárie Venomu v Náměšti", "V červenci 2026 se při přistání zřítil UH-1Y Venom, zemřela vojákyně a čtyři lidé byli zraněni. Provoz všech H-1 byl na měsíc pozastaven; policie případ prověřuje jako obecné ohrožení z nedbalosti.", "ctk_venom"],
   ["w", "Nákupy bez tendru", "F-35, Leopard 2A8 i CV90 pořízeny mezivládními dohodami nebo jednacím řízením. Kritici upozorňují na cenu a transparentnost, zastánci na rychlost a interoperabilitu.", "ctk_2a8"],
   ["w", "Mezera v letectvu", "Rekonstrukce Čáslavi vyhnala letadla do Pardubic a Náměšti; Gripeny se po roce 2027 zmenší na 12 kusů, F-35 přiletí do Čáslavi podle MO nejdříve koncem roku 2031 (19. 11. 2026); obce z okolí řeší hluk a kompenzace.", "mo_caslav26"],

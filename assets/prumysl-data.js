@@ -3,7 +3,7 @@
  * Pravidla úprav: AGENT.md.
  */
 window.PRU = {};
-PRU.UPDATED = "10. 12. 2026";
+PRU.UPDATED = "17. 12. 2026";
 
 PRU.SOURCES = {
   colt_9m26: ["Colt CZ Group / press.news (26. 11. 2026): výsledky za prvních devět měsíců 2026", "https://press.news/cs/article/241845-colt-cz-group-zvysila-upravenou-ebitda-o-84-9-na-6-3-miliardy-kc-v-prvnich-deviti-mesicich-2026"],
@@ -28,6 +28,7 @@ PRU.SOURCES = {
   respekt_mi: ["Respekt / ČTK (16. 2. 2026): 4,4 milionu kusů munice od vzniku iniciativy", "https://www.respekt.cz/informacni-servis/prezident-municni-iniciativa-od-sveho-vzniku-dodala-na-ukrajinu-4-4-milionu-kusu-munice-2026-02-16-12-27"],
   ex_spyder: ["Expats.cz (20. 9. 2026): SPYDER – vozidla kompletována v Česku", "https://www.expats.cz/czech-news/article/czechia-becomes-first-nato-country-to-deploy-israeli-spyder-air-defense"],
   ed_cv90sv: ["Ekonomický deník (18. 11. 2026): zpoždění CV90, BAE nabízí VOP CZ další technologie; hospodaření VOP CZ", "https://ekonomickydenik.cz/zpozdeni-bvp-cv90-technologie-vycvik/"],
+  ctk_pandmun: ["ČTK (14. 12. 2026): Obrana koupí munici pro Pandury za až 5,5 mld. Kč u ZVI (CSG)", "https://www.ceskenoviny.cz/zpravy/2915476"],
   hn_akv: ["Hospodářské noviny (13. 10. 2026): náhrada Pandurů – CSG, Patria se STV, Boxer", "https://archiv.hn.cz/c1-67944150-akvizicni-dekada-meni-vyzbroj-ceske-armady-po-stihackach-a-obrnencich-chce-transportery"]
 };
 
@@ -64,6 +65,7 @@ PRU.CAP = [
   ["Velkorážová munice", "CSG vyrobila v roce 2025 zhruba 550 tisíc velkorážových nábojů, v roce 2026 plánuje 850 tisíc a v roce 2027 až 1,1 milionu; nové linky staví v USA a v Řecku. STV Group má plně lokalizovanou výrobu těl granátů ráží 155, 152 a 122 mm.", "ed_csg"],
   ["Střelný prach jako úzké hrdlo", "Státní Explosia je jediný velký domácí výrobce prachů a náplní. Poptávka převyšuje kapacitu, firma investuje až 2 miliardy a dokončuje projekt rozšíření výroby náplní s podporou EU. O případném prodeji vláda zatím nerozhodla.", "sz_explosia2"],
   ["Zapojení do zakázek AČR", "Většina z 246 vozidel CV90 vzniká ve VOP CZ s nejméně 40 % hodnoty pro český průmysl, vozidla SPYDER kompletovaly VTÚ a Retia a podvozky pro CAESAR dodává Tatra. O náhradu Pandurů (až 250 vozidel) soutěží CSG, Patria se STV a Boxer.", "hn_akv"],
+  ["Munice pro Pandury od ZVI", "Ministerstvo obrany chce se ZVI ze skupiny CSG, jediným tuzemským výrobcem munice ráže 30×173 mm, uzavřít sedmiletou rámcovou smlouvu na pět typů nábojů pro Pandury II za až 5,5 mld Kč bez DPH; první dodávky v roce 2028, další do roku 2033 (informace vládě 14. 12. 2026).", "ctk_pandmun"],
   ["Muniční iniciativa", "Česká iniciativa nakupuje velkorážovou munici pro Ukrajinu na světovém trhu. Od vzniku dodala zhruba 4,4 milionu kusů; od roku 2026 ji Česko jen administrativně zajišťuje bez vlastního financování a počet přispívajících států klesl z 18 na 9.", "e24_mi"]
 ];
 
